@@ -5,6 +5,7 @@ import Topics from './pages/Topics'
 import Quiz from './pages/Quiz'
 import QuizSummary from './pages/QuizSummary'
 import Dashboard from './pages/Dashboard'
+import NotFound from './pages/NotFound'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import ProtectedRoute from './components/ProtectedRoute'
@@ -40,6 +41,7 @@ export default function App() {
       <Route path="/quiz" element={<AuthenticatedLayout><Quiz /></AuthenticatedLayout>} />
       <Route path="/quiz-summary" element={<AuthenticatedLayout><QuizSummary /></AuthenticatedLayout>} />
       <Route path="/dashboard" element={<AuthenticatedLayout><Dashboard /></AuthenticatedLayout>} />
+      <Route path="*" element={<PublicLayout><NotFound /></PublicLayout>} />
     </Routes>
   )
 }

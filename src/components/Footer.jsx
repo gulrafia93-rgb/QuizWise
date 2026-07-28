@@ -1,7 +1,27 @@
 export default function Footer() {
   return (
-    <footer className="text-center text-xs text-gray-400 py-4 border-t mt-auto">
-      Built with Claude as part of the AB Talks 60-Day Claude AI Challenge.
+    <footer
+      className="
+        mt-auto
+        py-5
+        text-center
+        text-sm
+        bg-[#FCFAF7]
+        dark:bg-[#2D221B]
+        border-t
+        border-[#E9DDCC]
+        dark:border-[#5A4333]
+        text-[#7A5230]
+        dark:text-[#D8C8B5]
+      "
+    >
+      <p>
+        © {new Date().getFullYear()}{" "}
+        <span className="font-semibold text-[#5C3B23] dark:text-[#F7F1E8]">
+          QuizWise
+        </span>
+        {" "}• Learn Smarter with AI-Powered Adaptive Quizzes.
+      </p>
     </footer>
   )
 }

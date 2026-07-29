@@ -1,16 +1,70 @@
-# React + Vite
+# QuizWise
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI-powered adaptive quiz app for exam prep — built as a 10-day capstone for the AB Talks 60-Day Claude AI Challenge.
 
-Currently, two official plugins are available:
+**Live app:** https://quizwise-1e1cc.web.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What it does
 
-## React Compiler
+Pick a topic (or paste/upload your own notes), and QuizWise generates an AI quiz on the spot. Question difficulty adapts in real time based on your answers — get one right, it gets harder; get one wrong, it gets easier. Every attempt is saved to your personal dashboard so you can track progress over time.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Email/password authentication
+- AI-generated multiple-choice questions (topic or your own notes/PDF)
+- Adaptive difficulty engine (Easy / Medium / Hard)
+- User-selectable starting difficulty
+- No-repeat question history per topic
+- Progress dashboard with score history and trend chart
+- Dark/light theme toggle
+- Fully responsive, accessible UI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **Frontend:** React (Vite), React Router, Tailwind CSS
+- **Backend:** Supabase (Auth + Postgres)
+- **AI:** Google Gemini API
+- **Charts:** Recharts
+- **Hosting:** Firebase Hosting
+
+## Getting Started
+
+```bash
+git clone https://github.com/gulrafia93-rgb/QuizWise.git
+cd QuizWise
+npm install
+```
+
+Create a `.env` file in the project root (see `.env.example` for the required variables):
+
+VITE_SUPABASE_URL=your_supabase_project_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+VITE_GEMINI_API_KEY=your_gemini_api_key
+
+
+Run locally:
+
+```bash
+npm run dev
+```
+
+Full setup details (Supabase table creation, security rules, getting API keys) are in `SETUP.md`.
+
+## Project Documentation
+
+- `PRD_QuizWise.docx` — Product Requirements Document
+- `ARCHITECTURE.md` — System design, tech stack decisions, decision log
+- `SCHEMA.md` — Database schema
+- `API.md` — Data operations reference
+- `UI-WIREFRAMES.md` — Screen flow and wireframes
+- `PROJECT-STRUCTURE.md` — Folder structure and rationale
+- `SETUP.md` / `ENVIRONMENT.md` — Setup and environment variable guide
+- `DAY3-SUMMARY.md` through `DAY9-SUMMARY.md` — Daily build logs
+
+## License
+
+MIT — see `LICENSE`.
+
+---
+
+Built  as part of the AB Talks 60-Day Claude AI Challenge.

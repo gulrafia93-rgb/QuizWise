@@ -1,7 +1,8 @@
 {
-  "name": "quizwise",
+ "name": "quizwise",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "AI-powered adaptive quiz app for exam prep — built for the AB Talks 60-Day Claude AI Challenge.",
   "type": "module",
   "scripts": {
     "dev": "vite",

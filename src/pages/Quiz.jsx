@@ -158,7 +158,7 @@ shadow-md
   }
 
   return (
-   <div className="max-w-lg mx-auto p-8 rounded-2xl bg-[#FCFAF7] dark:bg-[#2D221B] border border-[#E9DDCC] dark:border-[#5A4333] shadow-xl">
+   <div className="max-w-lg mx-auto mt-20 mb-20 p-8 rounded-2xl bg-[#FCFAF7] dark:bg-[#2D221B] border border-[#E9DDCC] dark:border-[#5A4333] shadow-xl">
       <div className="flex items-center justify-between mb-4">
        <p className="text-sm font-medium text-[#7A5230] dark:text-[#E9DDCC]">
           Question {questionNumber}/{TOTAL_QUESTIONS} &middot; Score: {score}
